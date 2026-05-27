@@ -6,7 +6,7 @@
     },
     "require": {
         "symfony/dependency-injection": "^3.1",
-        "symfony/yaml": "^3.1",
+        "symfony/yaml": "^5.4",
         "symfony/config": "^3.1"
     }
 }
